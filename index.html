@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Changxian Duan · Computer Engineering</title>
-  <meta name="description" content="Changxian Duan, computer engineering graduate student at Columbia University. CPU and GPU performance, memory systems, and formal verification. 段昌贤的个人主页。">
+  <meta name="description" content="Changxian Duan, computer engineering graduate student at Columbia University. CPU and GPU performance, memory systems, and formal verification.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <style>
     :root {
       --bg: #f6f5f0;
@@ -764,33 +764,16 @@
     }
 
     /* Chinese typography polish */
-    html[lang="zh"] h1,
-    html[lang="zh"] h2,
-    html[lang="zh"] .project-body h3 {
-      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", var(--font-sans);
-      font-weight: 600;
-      letter-spacing: 0.01em;
-    }
 
-    html[lang="zh"] h1 {
-      font-size: clamp(44px, 6.2vw, 82px);
-      line-height: 1.12;
-    }
 
-    html[lang="zh"] p {
-      line-height: 1.82;
-    }
+
+
+
 
     /* Subtle reveal animation */
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
-    }
-
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal.is-visible { animation: enter .55s var(--ease); }
+      @keyframes enter { from { opacity: .3; transform: translateY(12px); } }
     }
 
     /* Responsive */
@@ -884,13 +867,12 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Changxian Duan home">
         <span>CD<span class="brand-dot">.</span></span>
-        <span class="brand-sub" data-zh="计算机工程">Computer Engineering</span>
+        <span class="brand-sub">Computer Engineering</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a class="nav-link" href="#projects" data-section="projects"><span data-zh="项目">Projects</span></a>
-        <a class="nav-link" href="#education" data-section="education"><span data-zh="教育背景">Education</span></a>
+        <a class="nav-link" href="#projects" data-section="projects"><span>Projects</span></a>
+        <a class="nav-link" href="#education" data-section="education"><span>Education</span></a>
         <div class="header-controls">
-          <button id="lang" class="pill-btn" type="button" aria-label="Switch language">中文</button>
           <button id="theme-toggle" class="pill-btn" type="button" aria-label="Toggle color theme" title="Toggle color theme">
             <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
@@ -909,14 +891,14 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow"><span data-zh="哥伦比亚大学 · 硕士在读">Columbia University · M.S. Student</span></div>
-          <h1><span data-zh="段昌贤">Changxian<br>Duan</span></h1>
+          <div class="eyebrow"><span>Columbia University · M.S. Student</span></div>
+          <h1><span>Changxian<br>Duan</span></h1>
           <p class="hero-lead">
-            <span data-zh="我在哥伦比亚大学攻读计算机工程硕士，关注 CPU 和 GPU 如何搬运数据、程序在哪里变慢，以及如何验证程序的正确性。">I’m a master’s student at Columbia University. I study how CPUs and GPUs move data, where programs slow down, and how to check that they work correctly.</span>
+            <span>I’m a master’s student at Columbia University. I study how CPUs and GPUs move data, where programs slow down, and how to check that they work correctly.</span>
           </p>
           <div class="hero-actions">
             <a class="btn-primary" href="#projects">
-              <span data-zh="查看项目">View projects</span>
+              <span>View projects</span>
               <span aria-hidden="true">↓</span>
             </a>
             <a class="btn-ghost" href="https://github.com/ChangxianDuan" target="_blank" rel="noopener noreferrer">
@@ -928,7 +910,7 @@
         <div class="hero-visual" aria-hidden="true">
           <canvas id="hero-canvas"></canvas>
           <div class="hero-caption">
-            <span data-zh="访存拓扑 · 交互画布">memory topology</span>
+            <span>memory topology</span>
             <span id="hero-coord">u: 0.00 · v: 0.00</span>
           </div>
         </div>
@@ -939,25 +921,25 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker" id="focus-heading"><span data-zh="研究方向">Focus Areas</span></span>
-            <h2><span data-zh="系统性能与正确性">Systems, speed & correctness</span></h2>
+            <span class="section-kicker" id="focus-heading"><span>Focus Areas</span></span>
+            <h2><span>Systems, speed & correctness</span></h2>
           </div>
         </div>
         <div class="focus-grid">
           <div class="focus-card reveal">
             <span class="focus-num">01 / GPU</span>
-            <h3><span data-zh="GPU 并行内核">GPU & parallel kernels</span></h3>
-            <p><span data-zh="研究共享内存复用、线程块分块大小与访存模式对计算吞吐的影响。">Exploring shared-memory reuse, tile sizing, and memory access patterns on GPU kernels.</span></p>
+            <h3><span>GPU & parallel kernels</span></h3>
+            <p><span>Exploring shared-memory reuse, tile sizing, and memory access patterns on GPU kernels.</span></p>
           </div>
           <div class="focus-card reveal">
             <span class="focus-num">02 / MEMORY</span>
-            <h3><span data-zh="缓存与 NUMA">Cache hierarchy & NUMA</span></h3>
-            <p><span data-zh="在 Intel 与 AMD 平台上测量跨节点内存访问开销与循环分块带来的缓存变化。">Measuring remote NUMA latency and cache-miss behavior across Intel and AMD platforms.</span></p>
+            <h3><span>Cache hierarchy & NUMA</span></h3>
+            <p><span>Measuring remote NUMA latency and cache-miss behavior across Intel and AMD platforms.</span></p>
           </div>
           <div class="focus-card reveal">
             <span class="focus-num">03 / VERIFY</span>
-            <h3><span data-zh="有界形式化验证">Bounded verification</span></h3>
-            <p><span data-zh="借助模型检测与断言捕捉数组越界之外的语义与因果性错误。">Using model checking and assertions to catch subtle semantic bugs beyond memory bounds.</span></p>
+            <h3><span>Bounded verification</span></h3>
+            <p><span>Using model checking and assertions to catch subtle semantic bugs beyond memory bounds.</span></p>
           </div>
         </div>
       </div>
@@ -967,83 +949,83 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker"><span data-zh="精选项目">Selected Work</span></span>
-            <h2><span data-zh="精选项目">Selected projects</span></h2>
+            <span class="section-kicker"><span>Selected Work</span></span>
+            <h2><span>Selected projects</span></h2>
           </div>
-          <span class="section-note"><span data-zh="03 个实验与研究">03 studies</span></span>
+          <span class="section-note"><span>03 studies</span></span>
         </div>
 
         <div class="project-list">
           <article class="project-card reveal" data-accent="blue">
             <div class="project-media">
-              <span class="media-badge" data-zh="共享内存分块">Shared-memory tiling</span>
+              <span class="media-badge">Shared-memory tiling</span>
               <canvas id="canvas-nbody" aria-hidden="true"></canvas>
             </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="project-index">01 / GPU COMPUTE</span>
               </div>
-              <h3><span data-zh="N 体模拟">N-body simulation</span></h3>
+              <h3><span>N-body simulation</span></h3>
               <div class="project-tags">
                 <span class="tag">CUDA</span>
                 <span class="tag">PyCUDA</span>
                 <span class="tag">Nsight Compute</span>
               </div>
-              <p><span data-zh="我编写了两种 CUDA 内核，比较在共享内存中复用粒子数据对模拟速度的影响。">I implemented two CUDA kernels to measure how reusing particle data in shared memory affects simulation speed.</span></p>
+              <p><span>I implemented two CUDA kernels to measure how reusing particle data in shared memory affects simulation speed.</span></p>
               <details class="notes">
-                <summary><span data-zh="技术细节">Technical notes</span></summary>
-                <p><span data-zh="我在 Tesla T4 上调整分块大小，并用 Nsight Compute 对比访存模式。更大的分块能让线程复用更多数据，也会增加每个线程块的资源需求。">On a Tesla T4, I varied tile size and compared memory access patterns in Nsight Compute. Larger tiles let threads reuse more data, but also consume more resources per block.</span></p>
+                <summary><span>Technical notes</span></summary>
+                <p><span>On a Tesla T4, I varied tile size and compared memory access patterns in Nsight Compute. Larger tiles let threads reuse more data, but also consume more resources per block.</span></p>
               </details>
             </div>
           </article>
 
           <article class="project-card reveal" data-accent="emerald">
             <div class="project-media">
-              <span class="media-badge" data-zh="缓存与 NUMA">Cache & NUMA</span>
+              <span class="media-badge">Cache & NUMA</span>
               <canvas id="canvas-numa" aria-hidden="true"></canvas>
             </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="project-index">02 / MEMORY SYSTEMS</span>
               </div>
-              <h3><span data-zh="CPU 与内存性能">CPU & memory performance</span></h3>
+              <h3><span>CPU & memory performance</span></h3>
               <div class="project-tags">
                 <span class="tag">C++</span>
                 <span class="tag">Linux perf</span>
                 <span class="tag">Intel Pin</span>
                 <span class="tag">Python</span>
               </div>
-              <p><span data-zh="我在 Intel Haswell 和 AMD EPYC 平台测试排序性能，并分析跨 NUMA 节点访问内存的开销。">I benchmarked sorting workloads on Intel Haswell and AMD EPYC systems and studied the cost of remote NUMA access.</span></p>
+              <p><span>I benchmarked sorting workloads on Intel Haswell and AMD EPYC systems and studied the cost of remote NUMA access.</span></p>
               <details class="notes">
-                <summary><span data-zh="技术细节">Technical notes</span></summary>
-                <p><span data-zh="我改变内存分配位置，重复测量并比较运行时间。我还用 Intel Pin 分析循环顺序和分块方式对缓存未命中率的影响。">I compared repeated runs with different memory placements. I also used Intel Pin to explore how changing loop order and tiling affects cache misses.</span></p>
+                <summary><span>Technical notes</span></summary>
+                <p><span>I compared repeated runs with different memory placements. I also used Intel Pin to explore how changing loop order and tiling affects cache misses.</span></p>
               </details>
             </div>
           </article>
 
           <article class="project-card reveal" data-accent="amber">
             <div class="project-media">
-              <span class="media-badge" data-zh="因果注意力矩阵 · 可悬停">Causal mask · hover cells</span>
+              <span class="media-badge">Causal mask · hover cells</span>
               <canvas id="canvas-kv" aria-label="Interactive causal attention matrix"></canvas>
               <div class="matrix-readout" id="matrix-readout">
                 <span>j=2, k=3</span>
-                <strong data-zh="违规 · 读取未来位置">VIOLATION · future read</strong>
+                <strong>VIOLATION · future read</strong>
               </div>
             </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="project-index">03 / FORMAL VERIFICATION</span>
               </div>
-              <h3><span data-zh="KV 缓存验证">KV-cache verification</span></h3>
+              <h3><span>KV-cache verification</span></h3>
               <div class="project-tags">
                 <span class="tag">C</span>
                 <span class="tag">CBMC</span>
                 <span class="tag">Clang</span>
               </div>
-              <p><span data-zh="注意力循环能否在数组下标合法时读到未来位置的数据？我和队友围绕 llama2.c 研究了这个问题。">Can an attention loop read a future token while staying inside array bounds? I explored this question in a team study of llama2.c.</span></p>
+              <p><span>Can an attention loop read a future token while staying inside array bounds? I explored this question in a team study of llama2.c.</span></p>
               <details class="notes">
-                <summary><span data-zh="技术细节">Technical notes</span></summary>
-                <p><span data-zh="我为键和值的读取编写了断言。在小规模有界模型中，人为引入的索引错误触发了因果性断言，尽管访问位置仍在分配的内存范围内。">I wrote assertions for key and value reads. In a small bounded model, an injected indexing error violated the causal rule even though the access stayed within allocated memory.</span></p>
+                <summary><span>Technical notes</span></summary>
+                <p><span>I wrote assertions for key and value reads. In a small bounded model, an injected indexing error violated the causal rule even though the access stayed within allocated memory.</span></p>
               </details>
             </div>
           </article>
@@ -1055,8 +1037,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker"><span data-zh="学术经历">Academic Background</span></span>
-            <h2><span data-zh="教育背景">Education</span></h2>
+            <span class="section-kicker"><span>Academic Background</span></span>
+            <h2><span>Education</span></h2>
           </div>
         </div>
         <div class="edu-list">
@@ -1064,21 +1046,21 @@
             <div class="edu-school-wrap">
               <span class="edu-dot" aria-hidden="true"></span>
               <div>
-                <h3><span data-zh="哥伦比亚大学">Columbia University</span></h3>
-                <p><span data-zh="计算机工程硕士">M.S. in Computer Engineering</span></p>
+                <h3><span>Columbia University</span></h3>
+                <p><span>M.S. in Computer Engineering</span></p>
               </div>
             </div>
-            <time class="edu-date"><span data-zh="预计 2027 年 2 月毕业">Expected Feb 2027</span></time>
+            <time class="edu-date"><span>Expected Feb 2027</span></time>
           </div>
           <div class="edu-item reveal">
             <div class="edu-school-wrap">
               <span class="edu-dot" aria-hidden="true"></span>
               <div>
-                <h3><span data-zh="康涅狄格大学">University of Connecticut</span></h3>
-                <p><span data-zh="计算机科学学士 · 辅修数学">B.S. in Computer Science · Minor in Mathematics</span></p>
+                <h3><span>University of Connecticut</span></h3>
+                <p><span>B.S. in Computer Science · Minor in Mathematics</span></p>
               </div>
             </div>
-            <time class="edu-date"><span data-zh="2025 年 5 月">May 2025</span></time>
+            <time class="edu-date"><span>May 2025</span></time>
           </div>
         </div>
       </div>
@@ -1090,7 +1072,7 @@
       <span>© <span id="year">2026</span> Changxian Duan</span>
       <div class="footer-links">
         <a href="https://github.com/ChangxianDuan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="#top"><span data-zh="回到顶部">Back to top</span> ↑</a>
+        <a href="#top"><span>Back to top</span> ↑</a>
       </div>
     </div>
   </footer>
@@ -1099,19 +1081,13 @@
     (function () {
       const root = document.documentElement;
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const langBtn = document.getElementById("lang");
       const themeBtn = document.getElementById("theme-toggle");
       const iconMoon = document.getElementById("icon-moon");
       const iconSun = document.getElementById("icon-sun");
-      const phrases = [...document.querySelectorAll("[data-zh]")];
       const matrixReadout = document.getElementById("matrix-readout");
       const heroCoord = document.getElementById("hero-coord");
 
-      phrases.forEach((el) => {
-        el.dataset.en = el.innerHTML;
-      });
 
-      let currentLang = "en";
       let matrixState = { j: 2, k: 3, active: false };
 
       function updateMatrixReadout() {
@@ -1123,26 +1099,12 @@
         span.textContent = `j=${j}, k=${k}`;
         matrixReadout.classList.toggle("is-valid", isValid);
         if (isFault) {
-          strong.textContent = currentLang === "zh" ? "违规 · 读取未来位置" : "VIOLATION · future read";
+          strong.textContent = "VIOLATION · future read";
         } else if (isValid) {
-          strong.textContent = currentLang === "zh" ? "合法 · 因果范围内" : "OK · causal read";
+          strong.textContent = "OK · causal read";
         } else {
-          strong.textContent = currentLang === "zh" ? "屏蔽 · 未来令牌" : "MASKED · future token";
+          strong.textContent = "MASKED · future token";
         }
-      }
-
-      function setLanguage(zh) {
-        currentLang = zh ? "zh" : "en";
-        root.lang = currentLang;
-        document.title = zh
-          ? "段昌贤 · 计算机工程"
-          : "Changxian Duan · Computer Engineering";
-        phrases.forEach((el) => {
-          el.innerHTML = el.dataset[currentLang];
-        });
-        langBtn.textContent = zh ? "EN" : "中文";
-        langBtn.lang = zh ? "en" : "zh";
-        updateMatrixReadout();
       }
 
       function setTheme(theme) {
@@ -1153,23 +1115,9 @@
         try {
           localStorage.setItem("theme", theme);
         } catch (_) {}
-        drawAll();
       }
 
-      // Initialize language
-      const url = new URL(location.href);
-      const initialZh = url.searchParams.has("lang")
-        ? url.searchParams.get("lang") === "zh"
-        : (navigator.language || "").startsWith("zh");
-      setLanguage(initialZh);
-
-      langBtn.addEventListener("click", () => {
-        const nextZh = currentLang !== "zh";
-        setLanguage(nextZh);
-        url.searchParams.set("lang", nextZh ? "zh" : "en");
-        history.replaceState(null, "", url.search + location.hash);
-      });
-
+      updateMatrixReadout();
       // Initialize theme
       let savedTheme = null;
       try {
@@ -1180,6 +1128,7 @@
 
       themeBtn.addEventListener("click", () => {
         setTheme(root.dataset.theme === "dark" ? "light" : "dark");
+        drawAll();
       });
 
       // Scroll reveal
