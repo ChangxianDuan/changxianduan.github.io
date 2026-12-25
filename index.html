@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Changxian Duan · Computer Engineering</title>
+<meta name="description" content="Changxian Duan, computer engineering graduate student at Columbia University. CPU and GPU performance, memory systems and formal verification. 段昌贤的个人主页。">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--blue:#1549cb;--line:#d8d9d5;--ink:#162033;background:#fafaf7;color:var(--ink);font:16px/1.6 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+body,h1,h2,h3,p{margin:0}body{max-width:1260px;margin:auto;padding:0 5%}a{color:inherit;text-decoration:none}button,summary{cursor:pointer}button{color:inherit;font:inherit;border:0;background:none;padding:0}a:hover,button:hover,summary:hover{color:var(--blue)}
+header,nav,footer,.links,.school{display:flex;align-items:center;gap:30px}header,footer,.school{justify-content:space-between}header{height:86px;border-bottom:1px solid var(--line);font-size:14px}header>a{font:bold 26px Georgia;letter-spacing:-2px}header b{color:var(--blue)}nav{gap:32px}nav button{border:1px solid #c9cdcf;border-radius:20px;min-width:68px;padding:4px 12px}
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(450px,39vw,535px);isolation:isolate}.intro{width:60%;padding:55px 0}.hero canvas{position:absolute;right:-3%;width:52%;height:91%;z-index:-1;mask-image:linear-gradient(to right,transparent,#000 17%)}small{display:block;font:600 12px/1.55 'Courier New',monospace;text-transform:uppercase;letter-spacing:.105em;color:var(--blue)}.intro small:before{content:"";display:inline-block;background:currentColor;width:24px;height:2px;vertical-align:middle;margin-right:12px}h1,h2{font-family:Georgia,'Songti SC',serif;font-weight:400;letter-spacing:-.052em;line-height:1.05}h1{font-size:clamp(52px,6.6vw,91px);margin:19px 0 22px}h2{font-size:clamp(36px,3.4vw,48px);margin-bottom:32px}p{color:#505b6a}.intro p{font-size:clamp(17px,1.43vw,20px);max-width:84%;line-height:1.65}.links{margin-top:30px;font-size:15px;font-weight:500;gap:24px}.primary{background:var(--blue);color:white;padding:12px 21px;border-radius:7px}.primary:hover{background:#12348c;color:white}.links i,footer i{font-style:normal;margin-left:8px;font-size:17px}
+section{padding:50px 0 68px;border-top:1px solid var(--line);scroll-margin-top:10px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}article{min-width:0}article canvas{display:block;width:100%;height:clamp(155px,14vw,200px);background:#e8eefb;border-radius:10px;margin-bottom:22px}article:nth-child(2) canvas{background:#e2efea}article:nth-child(3) canvas{background:#f7ebdd}h3{font-size:22px;letter-spacing:-.035em;line-height:1.3;margin:9px 0}article p,details{font-size:15px}summary{list-style:none;color:var(--blue);margin:14px 0 8px;display:inline-block;font-weight:600}summary::-webkit-details-marker{display:none}summary:after{content:' ＋'}details[open] summary:after{content:' −'}.school{padding:16px 0;align-items:baseline}.school+.school{border-top:1px solid var(--line)}.school time{color:#536175;font:14px monospace;text-align:right}footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px}footer a{color:var(--blue)}
+html[lang=zh] h1,html[lang=zh] h2{letter-spacing:.02em;font-weight:600}html[lang=zh] p{line-height:1.85}
+@media(max-width:800px){body{padding:0 6%}header{height:70px}nav{gap:16px}header{gap:10px}.hero{display:block}.intro{width:100%;padding:52px 0 0}.intro p{max-width:100%}.hero canvas{display:block;position:relative;width:100%;height:clamp(200px,58vw,315px);right:0;mask-image:none}.cards{grid-template-columns:1fr;gap:35px}article canvas{height:clamp(155px,45vw,225px)}section{padding:36px 0}.school{display:block}.school time{display:block;text-align:left;margin-top:6px}h1{font-size:clamp(39px,10.8vw,72px)}.intro small{font-size:11px}nav button{min-width:54px;padding:4px 8px}footer{gap:8px}}
+@media(max-width:380px){nav{gap:10px;font-size:13px}.links{gap:16px}.primary{padding:10px 14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body id="top"><header><a href="#top" aria-label="Changxian Duan">CD<b>.</b></a><nav><a href="#projects"><span data-zh="项目">Projects</span></a><a href="#education"><span data-zh="教育背景">Education</span></a><button id="lang" type="button">中文</button></nav></header>
+<main><div class="hero"><div class="intro"><small><span data-zh="计算机工程">Computer Engineering</span></small><h1><span data-zh="段昌贤">Changxian Duan</span></h1><p><span data-zh="我在哥伦比亚大学攻读计算机工程硕士，关注 CPU 和 GPU 如何搬运数据、程序在哪里变慢，以及如何验证程序的正确性。">I’m a master’s student at Columbia University. I study how CPUs and GPUs move data, where programs slow down, and how to check that they work correctly.</span></p><div class="links"><a class="primary" href="#projects"><span data-zh="查看项目">View projects</span><i>↓</i></a><a href="https://github.com/ChangxianDuan">GitHub<i>↗</i></a></div></div><canvas aria-hidden="true"></canvas></div>
+<section id="projects"><h2><span data-zh="精选项目">Selected projects</span></h2><div class="cards"><article><canvas aria-hidden="true"></canvas><small>CUDA · PyCUDA · Nsight Compute</small><h3><span data-zh="N 体模拟">N-body simulation</span></h3><p><span data-zh="我编写了两种 CUDA 内核，比较在共享内存中复用粒子数据对模拟速度的影响。">I implemented two CUDA kernels to measure how reusing particle data in shared memory affects simulation speed.</span></p><details><summary><span data-zh="技术细节">Technical notes</span></summary><p><span data-zh="我在 Tesla T4 上调整分块大小，并用 Nsight Compute 对比访存模式。更大的分块能让线程复用更多数据，也会增加每个线程块的资源需求。">On a Tesla T4, I varied tile size and compared memory access patterns in Nsight Compute. Larger tiles let threads reuse more data, but also consume more resources per block.</span></p></details></article><article><canvas aria-hidden="true"></canvas><small>C++ · Linux perf · Python</small><h3><span data-zh="CPU 与内存性能">CPU & memory performance</span></h3><p><span data-zh="我在 Intel Haswell 和 AMD EPYC 平台测试排序性能，并分析跨 NUMA 节点访问内存的开销。">I benchmarked sorting workloads on Intel Haswell and AMD EPYC systems and studied the cost of remote NUMA access.</span></p><details><summary><span data-zh="技术细节">Technical notes</span></summary><p><span data-zh="我改变内存分配位置，重复测量并比较运行时间。我还用 Intel Pin 分析循环顺序和分块方式对缓存未命中率的影响。">I compared repeated runs with different memory placements. I also used Intel Pin to explore how changing loop order and tiling affects cache misses.</span></p></details></article><article><canvas aria-hidden="true"></canvas><small>C · CBMC · Clang</small><h3><span data-zh="KV 缓存验证">KV-cache verification</span></h3><p><span data-zh="注意力循环能否在数组下标合法时读到未来位置的数据？我和队友围绕 llama2.c 研究了这个问题。">Can an attention loop read a future token while staying inside array bounds? I explored this question in a team study of llama2.c.</span></p><details><summary><span data-zh="技术细节">Technical notes</span></summary><p><span data-zh="我为键和值的读取编写了断言。在小规模有界模型中，人为引入的索引错误触发了因果性断言，尽管访问位置仍在分配的内存范围内。">I wrote assertions for key and value reads. In a small bounded model, an injected indexing error violated the causal rule even though the access stayed within allocated memory.</span></p></details></article></div></section>
+<section id="education"><h2><span data-zh="教育背景">Education</span></h2><div class="school"><div><h3><span data-zh="哥伦比亚大学">Columbia University</span></h3><p><span data-zh="计算机工程硕士">M.S. in Computer Engineering</span></p></div><time><span data-zh="预计 2027 年 2 月毕业">Expected Feb 2027</span></time></div><div class="school"><div><h3><span data-zh="康涅狄格大学">University of Connecticut</span></h3><p><span data-zh="计算机科学学士 · 辅修数学">B.S. in Computer Science · Minor in Mathematics</span></p></div><time><span data-zh="2025 年 5 月">May 2025</span></time></div></section></main><footer>© Changxian Duan <a href="https://github.com/ChangxianDuan">GitHub<i>↗</i></a><a href="#top"><span data-zh="回到顶部">Back to top</span> ↑</a></footer><script>
+const toggle=document.querySelector('#lang'), phrases=[...document.querySelectorAll('[data-zh]')];
+phrases.forEach(el=>el.dataset.en=el.textContent);
+function language(zh){
+ document.documentElement.lang=zh?'zh':'en';
+ document.title=zh?'段昌贤 · 计算机工程':'Changxian Duan · Computer Engineering';
+ phrases.forEach(el=>el.textContent=el.dataset[zh?'zh':'en']);
+ toggle.textContent=zh?'EN':'中文';
+ toggle.lang=zh?'en':'zh';
+}
+const url=new URL(location.href);
+language(url.searchParams.has('lang')?url.searchParams.get('lang')==='zh':navigator.language.startsWith('zh'));
+toggle.onclick=()=>{let zh=document.documentElement.lang==='en';language(zh);url.searchParams.set('lang',zh?'zh':'en');history.replaceState(null,'',url.search+location.hash)};
+function paint(canvas,i){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2),g=canvas.getContext('2d');
+ canvas.width=w*d;canvas.height=h*d;g.scale(d,d);g.translate(w/2,h/2);
+ const {cos,sin,exp,PI}=Math,blue='#1549cb';
+ function dot(x,y,r,color){g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,2*PI);g.fill()}
+ if(!i){
+ g.scale(w/560,h/440);
+ for(let x=-260;x<270;x+=20)for(let y=-165;y<=165;y+=20)dot(x,y,.8,'#bbcbe5');
+ const point=(u,v)=>[u*207+v*67, v*98-u*32+29-148*exp(-4*(u-.28)**2-3.5*(v+.18)**2)+59*exp(-7*(u+.43)**2-5*(v-.27)**2)+18*sin(u*5+v*3)];
+ for(let j=0;j<49;j++){
+ let v=j/24-1;
+ g.beginPath();
+ for(let k=0;k<=96;k++)g.lineTo(...point(k/48-1,v));
+ for(let k=96;k>=0;k--)g.lineTo(...point(k/48-1,v+1/24));
+ g.closePath();g.fillStyle='#fafaf7';g.fill();g.strokeStyle='#2359d8';g.lineWidth=.95;g.stroke();
+ for(let k=0;k<=48;k++){let u=k/24-1;g.beginPath();g.moveTo(...point(u,v));g.lineTo(...point(u,v+1/24));g.lineWidth=.6;g.stroke()}
+ }
+ for(let [u,v] of [[.25,-.125],[-.625,.5],[.75,.75]]){const [x,y]=point(u,v);g.strokeStyle=blue;g.setLineDash([3,4]);g.beginPath();g.moveTo(x,y);g.lineTo(x,y-50);g.stroke();dot(x,y,4,blue);dot(x,y-50,3,blue)}
+ return}
+ const s=Math.min(w/320,h/170);g.scale(s,s);
+ if(i===1){
+ for(let a=0;a<7;a++){g.save();g.rotate(-.72+a*.17);g.strokeStyle='#3767c5aa';g.beginPath();g.ellipse(0,0,113-a*4,23+a*3,0,0,PI*2);g.stroke();let t=a*2.41;dot((113-a*4)*cos(t),(23+a*3)*sin(t),3+a%3,blue);g.restore()}dot(0,0,9,blue)
+ }else if(i===2){
+ g.transform(.87,.43,-.87,.43,0,0);
+ for(let j=2;j>=0;j--){g.save();g.translate(-55+23*(j-1),-55+23*(j-1));g.fillStyle='#e2efea';g.strokeStyle='#156455';g.fillRect(0,0,110,110);g.strokeRect(0,0,110,110);for(let x=6;x<105;x+=17)for(let y=6;y<105;y+=17){g.fillStyle=j?'#83b7a7':(x+y)%3?'#237762':'#54af91';g.fillRect(x,y,13,13)}g.restore()}
+ }else{
+ for(let j=0;j<7;j++)for(let k=0;k<7;k++){let x=19*(k-3),y=19*(j-3);g.fillStyle=k<=j?'#bc572c':'#e5d1b9';g.fillRect(x-7,y-7,14,14);if(j===2&&k===3){g.fillStyle='#fff';g.fillRect(x-7,y-7,14,14);g.strokeStyle='#a33d19';g.strokeRect(x-7,y-7,14,14);g.beginPath();g.moveTo(x-4,y-4);g.lineTo(x+4,y+4);g.moveTo(x-4,y+4);g.lineTo(x+4,y-4);g.stroke()}}
+ }}
+const draw=()=>document.querySelectorAll('canvas').forEach(paint);draw();window.addEventListener('resize',draw);
+</script></body></html>
